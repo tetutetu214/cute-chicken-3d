@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# シークレット類（.env はリポジトリに含めない）
+.env
+*.env
+
+# Pixar『Piper』参考スクリーンショット（版権保護のため Git にあげない）
+docs/スクリーンショット*.png
+docs/screenshot*.png
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
